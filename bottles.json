@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "brand": "AquaFresh",
+    "type": "Water Bottle",
+    "material": "Plastic",
+    "capacity_ml": 500,
+    "price": 50,
+    "color": "Blue",
+    "in_stock": true,
+    "image": "https://images.unsplash.com/photo-1526401485004-2aa7f3a3b8c5"
+  },
+  {
+    "id": 2,
+    "brand": "ThermoSteel",
+    "type": "Thermal Bottle",
+    "material": "Stainless Steel",
+    "capacity_ml": 750,
+    "price": 850,
+    "color": "Silver",
+    "in_stock": true,
+    "image": "https://images.unsplash.com/photo-1600185365483-26d7e1f5c7c5"
+  },
+  {
+    "id": 3,
+    "brand": "EcoSip",
+    "type": "Reusable Bottle",
+    "material": "Glass",
+    "capacity_ml": 600,
+    "price": 450,
+    "color": "Green",
+    "in_stock": false,
+    "image": "https://images.unsplash.com/photo-1585386959984-a41552231658"
+  },
+  {
+    "id": 4,
+    "brand": "SportX",
+    "type": "Sports Bottle",
+    "material": "BPA-Free Plastic",
+    "capacity_ml": 1000,
+    "price": 650,
+    "color": "Red",
+    "in_stock": true,
+    "image": "https://images.unsplash.com/photo-1599058917212-d750089bc07e"
+  },
+  {
+    "id": 5,
+    "brand": "HydroMax",
+    "type": "Insulated Bottle",
+    "material": "Stainless Steel",
+    "capacity_ml": 1200,
+    "price": 1200,
+    "color": "Black",
+    "in_stock": false,
+    "image": "https://images.unsplash.com/photo-1590080877777-4c8e8d8b32f3"
+  }
+]
